@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "baseUrl": "https://cdn.jsdelivr.net/gh/dipesht16/Depth-Catalog@main/",
+  "wallpapers": [
+    {
+      "id": "001_aurora_peak",
+      "title": "Aurora Peak",
+      "category": "Minimal",
+      "thumb": "wallpapers/001-aurora-peak/v1/thumb.jpg",
+      "bg": "wallpapers/001-aurora-peak/v1/bg.jpg",
+      "fg": "wallpapers/001-aurora-peak/v1/fg.png",
+      "config": {
+        "fontFamily": "SF Pro Display",
+        "fontSize": 0.30,
+        "verticalPos": 0.19,
+        "liquidGlassClockEnabled": true,
+        "edgeStrokeEnabled": true,
+        "atmosphericDepthEnabled": true,
+        "showDate": true,
+        "dateVerticalPos": 0.08
+      }
+    }
+  ]
+}
