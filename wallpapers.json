@@ -1,24 +1,78 @@
 {
-  "version": 1,
-  "baseUrl": "https://cdn.jsdelivr.net/gh/dipesht16/Depth-Catalog@main/",
-  "wallpapers": [
-    {
-      "id": "001_aurora_peak",
-      "title": "Aurora Peak",
-      "category": "Minimal",
-      "thumb": "wallpapers/001-aurora-peak/v1/thumb.jpg",
-      "bg": "wallpapers/001-aurora-peak/v1/bg.jpg",
-      "fg": "wallpapers/001-aurora-peak/v1/fg.png",
-      "config": {
-        "fontFamily": "SF Pro Display",
-        "fontSize": 0.30,
-        "verticalPos": 0.19,
-        "liquidGlassClockEnabled": true,
-        "edgeStrokeEnabled": true,
-        "atmosphericDepthEnabled": true,
-        "showDate": true,
-        "dateVerticalPos": 0.08
-      }
-    }
-  ]
+    "version": 1,
+    "baseUrl": "https://cdn.jsdelivr.net/gh/dipesht16/Depth-Catalog@main/",
+    "wallpapers": [
+        {
+            "id": "lighting-1797144168",
+            "title": "Lighting",
+            "category": "Cars",
+            "thumb": "wallpapers/lighting-1797144168/thumb.jpg",
+            "bg": "wallpapers/lighting-1797144168/bg.jpg",
+            "fg": "wallpapers/lighting-1797144168/fg.png",
+            "config": {
+                "fontSize": 0.74881935,
+                "horizontalPos": 0.48,
+                "verticalPos": 0.09514688,
+                "clockFormat": "HH.MM",
+                "is24HourFormat": false,
+                "fontColor": -6674929,
+                "fontFamily": "fonts/Anime_02.otf",
+                "letterSpacing": -0.15706348,
+                "clockLineSpacing": 0.96840656,
+                "textOpacity": 1.0,
+                "shadowEnabled": false,
+                "strokeEnabled": false,
+                "edgeStrokeEnabled": false,
+                "atmosphericDepthEnabled": false,
+                "liquidGlassClockEnabled": false,
+                "depthEnabled": true,
+                "depthMode": "Standard",
+                "showDate": false,
+                "dateFontSize": 0.042772256,
+                "dateHorizontalPos": 0.5,
+                "dateVerticalPos": 0.27893737,
+                "dateColor": -1772,
+                "dateFormat": "MMM dd, yyyy",
+                "dateAllCaps": true,
+                "dateBold": true,
+                "dateLiquidGlassEnabled": true
+            }
+        },
+        {
+            "id": "001_aurora_peak",
+            "title": "Aurora Peak",
+            "category": "Minimal",
+            "thumb": "wallpapers/001-aurora-peak/v1/thumb.jpg",
+            "bg": "wallpapers/001-aurora-peak/v1/bg.jpg",
+            "fg": "wallpapers/001-aurora-peak/v1/fg.png",
+            "config": {
+                "fontSize": 0.3,
+                "horizontalPos": 0.48,
+                "verticalPos": 0.19,
+                "clockFormat": "HH:MM",
+                "is24HourFormat": false,
+                "fontColor": -1,
+                "fontFamily": "SF Pro Display",
+                "letterSpacing": 0.0,
+                "clockLineSpacing": 0.9,
+                "textOpacity": 1.0,
+                "shadowEnabled": true,
+                "strokeEnabled": false,
+                "edgeStrokeEnabled": true,
+                "atmosphericDepthEnabled": true,
+                "liquidGlassClockEnabled": true,
+                "depthEnabled": true,
+                "depthMode": "Standard",
+                "showDate": true,
+                "dateFontSize": 0.034,
+                "dateHorizontalPos": 0.5,
+                "dateVerticalPos": 0.08,
+                "dateColor": -1,
+                "dateFormat": "EEE, MMM dd",
+                "dateAllCaps": true,
+                "dateBold": false,
+                "dateLiquidGlassEnabled": true
+            }
+        }
+    ]
 }
