@@ -37,42 +37,6 @@
                 "dateBold": true,
                 "dateLiquidGlassEnabled": true
             }
-        },
-        {
-            "id": "001_aurora_peak",
-            "title": "Aurora Peak",
-            "category": "Minimal",
-            "thumb": "wallpapers/001-aurora-peak/v1/thumb.jpg",
-            "bg": "wallpapers/001-aurora-peak/v1/bg.jpg",
-            "fg": "wallpapers/001-aurora-peak/v1/fg.png",
-            "config": {
-                "fontSize": 0.3,
-                "horizontalPos": 0.48,
-                "verticalPos": 0.19,
-                "clockFormat": "HH:MM",
-                "is24HourFormat": false,
-                "fontColor": -1,
-                "fontFamily": "SF Pro Display",
-                "letterSpacing": 0.0,
-                "clockLineSpacing": 0.9,
-                "textOpacity": 1.0,
-                "shadowEnabled": true,
-                "strokeEnabled": false,
-                "edgeStrokeEnabled": true,
-                "atmosphericDepthEnabled": true,
-                "liquidGlassClockEnabled": true,
-                "depthEnabled": true,
-                "depthMode": "Standard",
-                "showDate": true,
-                "dateFontSize": 0.034,
-                "dateHorizontalPos": 0.5,
-                "dateVerticalPos": 0.08,
-                "dateColor": -1,
-                "dateFormat": "EEE, MMM dd",
-                "dateAllCaps": true,
-                "dateBold": false,
-                "dateLiquidGlassEnabled": true
-            }
         }
     ]
 }
