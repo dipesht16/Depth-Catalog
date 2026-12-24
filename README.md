@@ -1,6 +1,6 @@
 # Depth-Catalog
 
-Remote OTA wallpaper catalog for **DepthX**.
+Remote OTA wallpaper catalog for Rift.
 
 ## Adding a New Wallpaper
 1. Create a folder: `wallpapers/<id>/v1/`
