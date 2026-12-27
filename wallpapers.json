@@ -3,6 +3,87 @@
     "baseUrl": "https://cdn.jsdelivr.net/gh/dipesht16/Depth-Catalog@main/",
     "wallpapers": [
         {
+            "id": "naruto-1798375379",
+            "title": "Naruto",
+            "category": "Anime",
+            "thumb": "wallpapers/naruto-1798375379/thumb.jpg",
+            "bg": "wallpapers/naruto-1798375379/bg.jpg",
+            "fg": "wallpapers/naruto-1798375379/fg.png",
+            "config": {
+                "fontSize": 0.79684067,
+                "horizontalPos": 0.48,
+                "verticalPos": 0.10146592,
+                "clockFormat": "HH:MM",
+                "is24HourFormat": false,
+                "fontColor": -1,
+                "separateHourMinuteColor": false,
+                "hourColor": -1,
+                "minuteColor": -1,
+                "hollowClockEnabled": false,
+                "fontFamily": "fonts/tall/Aminoke-lxmG0.ttf",
+                "letterSpacing": 0.0,
+                "clockLineSpacing": 0.9,
+                "secondaryColor": -9114667,
+                "clockGradientEnabled": true,
+                "clockGradientAngle": 90.0,
+                "animatedGradientEnabled": false,
+                "glassShimmerEnabled": false,
+                "animationSpeed": 1.0,
+                "photoScale": 1.0,
+                "photoOffsetX": 0.0,
+                "photoOffsetY": 0.0,
+                "textOpacity": 1.0,
+                "shadowEnabled": true,
+                "strokeEnabled": false,
+                "strokeColor": -15069430,
+                "strokeWidth": 5.97422,
+                "edgeStrokeEnabled": true,
+                "atmosphericDepthEnabled": true,
+                "liquidGlassClockEnabled": true,
+                "edgeWidth": 2.580357,
+                "edgeGlowIntensity": 1.6038456,
+                "edgeLuma": 3.373078,
+                "atmosphericOpacity": 1.0,
+                "atmosphericAmount": 0.25,
+                "atmosphericLuma": 1.1275635,
+                "depthEnabled": true,
+                "depthMode": "Standard",
+                "rotation": 0.0,
+                "stretch": 1.0,
+                "horizontalSkew": 0.0,
+                "verticalSkew": 0.0,
+                "bottomSkewH": 0.0,
+                "leftSkew": 0.0,
+                "showDate": true,
+                "dateFontSize": 0.07051462,
+                "dateHorizontalPos": 0.5,
+                "dateVerticalPos": 0.063553475,
+                "dateColor": -16084,
+                "dateGradientEnabled": false,
+                "dateSecondaryColor": -65336,
+                "dateGradientAngle": 90.0,
+                "dateFormat": "MM-dd-yyyy",
+                "dateAllCaps": true,
+                "dateBold": true,
+                "dateLiquidGlassEnabled": true,
+                "dateShadowEnabled": true,
+                "dateGlassShimmerEnabled": true,
+                "dateFont": "fonts/tall/MetrofuturaTallRoundedLogo-pgW7a.otf",
+                "dateLocale": "",
+                "dateOrientation": "horizontal",
+                "customTextEnabled": false,
+                "customText": "",
+                "customTextHorizontalPos": 0.5,
+                "customTextVerticalPos": 0.72,
+                "customTextSize": 0.036,
+                "customTextColor": -1,
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
+            }
+        },
+        {
             "id": "sponge-bob-1798121831",
             "title": "Sponge Bob",
             "category": "Cartoon",
@@ -77,7 +158,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -155,7 +239,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -233,7 +320,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -311,7 +401,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -389,7 +482,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -467,7 +563,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -545,7 +644,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -623,7 +725,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -701,7 +806,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -779,7 +887,10 @@
                 "customTextVerticalPos": 0.19549067,
                 "customTextSize": 0.059854932,
                 "customTextColor": -1,
-                "customTextAllCaps": true
+                "customTextAllCaps": true,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -857,7 +968,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -935,7 +1049,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1013,7 +1130,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1091,7 +1211,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1169,7 +1292,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1247,7 +1373,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1325,7 +1454,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1403,7 +1535,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1481,7 +1616,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1559,7 +1697,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1637,7 +1778,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1715,7 +1859,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1793,7 +1940,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1871,7 +2021,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -1949,7 +2102,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2027,7 +2183,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2105,7 +2264,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2183,7 +2345,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2261,7 +2426,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2339,7 +2507,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2417,7 +2588,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2495,7 +2669,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2573,7 +2750,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2651,7 +2831,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2729,7 +2912,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2807,7 +2993,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2885,7 +3074,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -2963,7 +3155,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3041,7 +3236,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3119,7 +3317,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3197,7 +3398,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3275,7 +3479,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3353,7 +3560,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3431,7 +3641,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3509,7 +3722,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3587,7 +3803,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3665,7 +3884,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3743,7 +3965,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3821,7 +4046,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3899,7 +4127,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -3977,7 +4208,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4055,7 +4289,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4133,7 +4370,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4211,7 +4451,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4289,7 +4532,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4367,7 +4613,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4445,7 +4694,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4523,7 +4775,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4601,7 +4856,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4679,7 +4937,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4757,7 +5018,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4835,7 +5099,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         },
         {
@@ -4913,7 +5180,10 @@
                 "customTextVerticalPos": 0.72,
                 "customTextSize": 0.036,
                 "customTextColor": -1,
-                "customTextAllCaps": false
+                "customTextAllCaps": false,
+                "parallaxEnabled": false,
+                "gyroParallaxEnabled": false,
+                "parallaxStrength": 0.5
             }
         }
     ]
